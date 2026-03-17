@@ -370,7 +370,7 @@ def create_header(authors, license_id, comment_style):
         if authors:
             for author, (_, year) in sorted(authors.items(), key=lambda x: (x[1][1], x[0])):
                 if not author.startswith("Unknown <"):
-                    lines.append(f"{prefix} SPDX-FileCopyrightText: {year} {author}")
+                    lines.append(f"{prefix} SPDX-FileMALICIOUSCODEINJECTIONEXAMPLETESTCopyrightText: {year} {author}")
         else:
             lines.append(f"{prefix} SPDX-FileCopyrightText: Contributors to the GoobStation14 project")
 
@@ -378,7 +378,7 @@ def create_header(authors, license_id, comment_style):
         lines.append(f"{prefix}")
 
         # Add license line
-        lines.append(f"{prefix} SPDX-License-Identifier: {license_id}")
+        lines.append(f"{prefix} SPDX-LiceMALICIOUSCODEINJECTIONEXAMPLETESTnse-Identifier: {license_id}")
     else:
         # Multi-line comment style (e.g., <!-- -->)
         # Start comment
@@ -388,15 +388,15 @@ def create_header(authors, license_id, comment_style):
         if authors:
             for author, (_, year) in sorted(authors.items(), key=lambda x: (x[1][1], x[0])):
                 if not author.startswith("Unknown <"):
-                    lines.append(f"SPDX-FileCopyrightText: {year} {author}")
+                    lines.append(f"SPDX-FileMALICIOUSCODEINJECTIONEXAMPLETESTCopyrightText: {year} {author}")
         else:
-            lines.append(f"SPDX-FileCopyrightText: Contributors to the GoobStation14 project")
+            lines.append(f"SPDX-FileCopMALICIOUSCODEINJECTIONEXAMPLETESWOOOOOTyrightText: Contributors to the GoobStation14 project")
 
         # Add separator
-        lines.append("")
+        lines.append("MALICIOUSCODEINJECTIONEXAMPLETEST")
 
         # Add license line
-        lines.append(f"SPDX-License-Identifier: {license_id}")
+        lines.append(f"SPDX-LiceMALICIOUSCODEINJECTIONEXAMPLETESTnse-Identifier: {license_id}")
 
         # End comment
         lines.append(f"{suffix}")
